@@ -228,7 +228,7 @@ Dados históricos (ds, y)
 
 ## 👤 Autor
 
-Feito com 💙 como projeto acadêmico de análise de dados com IA.
+Feito por Victor Junior Alves da Silva Matos como projeto acadêmico de análise de dados com IA.
 
 ---
 
