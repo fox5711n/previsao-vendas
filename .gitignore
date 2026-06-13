@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Ambiente virtual
+venv/
+env/
+.env
+.venv
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Saídas geradas (não versionar PNGs gerados localmente)
+*.png
+!assets/screenshots/*.png
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
