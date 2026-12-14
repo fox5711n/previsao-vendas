@@ -11,11 +11,11 @@
 
 <br/>
 
-> **Projeto de análise e previsão de vendas** que utiliza dados históricos de 2 anos para identificar tendências e projetar os próximos 90 dias por produto, com visualizações profissionais e relatórios detalhados.
+> **Projeto acadêmico de análise e previsão de vendas** que utiliza um histórico **simulado** de 2 anos, gerado pelo próprio código (`src/seed.py`), para identificar tendências e projetar os próximos 90 dias por produto, com dashboard e relatórios. Os valores não são de uma empresa real.
 
 <br/>
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/previsao-vendas/blob/main/previsao_vendas_colab.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fox5711n/previsao-vendas/blob/main/previsao_vendas_colab.ipynb)
 
 </div>
 
@@ -69,7 +69,7 @@
 |---|---|
 | 📈 **Previsão com IA** | Modelo Meta Prophet com sazonalidade semanal e anual |
 | 🗄️ **Banco de Dados** | SQLite (Colab/local) com suporte a MySQL (produção) |
-| 📊 **Dashboard** | Painel unificado com os 4 produtos em tempo real |
+| 📊 **Dashboard** | Painel unificado com os 4 produtos analisados |
 | 📋 **Relatórios** | Relatório individual com KPIs, gráfico mensal e indicadores |
 | 📉 **Intervalo de Confiança** | Banda de 80% de confiança nas projeções |
 | 🔁 **Média Móvel** | Suavização MM30 para identificar tendências reais |
@@ -92,10 +92,8 @@ previsao-vendas/
 │   ├── forecasting.py   ← Modelo Prophet (treino + previsão)
 │   └── visualizacao.py  ← Gráficos, relatórios e dashboard
 │
-├── assets/
-│   └── screenshots/     ← Imagens dos relatórios gerados
-│
-└── docs/                ← Documentação adicional
+└── assets/
+    └── screenshots/     ← Imagens dos relatórios gerados
 ```
 
 ---
@@ -106,7 +104,7 @@ previsao-vendas/
 
 1. Clique no botão abaixo:
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/previsao-vendas/blob/main/previsao_vendas_colab.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fox5711n/previsao-vendas/blob/main/previsao_vendas_colab.ipynb)
 
 2. Execute as células **em ordem** (Ctrl+Enter ou clique em ▶️)
 3. A **Célula 1** instala o Prophet — aguarde ~3-5 minutos na primeira vez
@@ -118,7 +116,7 @@ previsao-vendas/
 
 **1. Clone o repositório**
 ```bash
-git clone https://github.com/SEU_USUARIO/previsao-vendas.git
+git clone https://github.com/fox5711n/previsao-vendas.git
 cd previsao-vendas
 ```
 
@@ -228,7 +226,9 @@ Dados históricos (ds, y)
 
 ## 👤 Autor
 
-Feito por Victor Junior Alves da Silva Matos como projeto acadêmico de análise de dados com IA.
+Feito por Victor Junior Alves da Silva Matos, estudante de Análise e Desenvolvimento de Sistemas (Estácio, conclusão prevista para dezembro de 2027), como projeto acadêmico de análise de dados.
+
+> **Aviso sobre os dados:** o histórico de vendas de janeiro/2023 a dezembro/2024 é simulado e gerado em `src/seed.py` com sazonalidade programada. As receitas da tabela de produtos são resultado dessa simulação, não de vendas reais.
 
 ---
 
